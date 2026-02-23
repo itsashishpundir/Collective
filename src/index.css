@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased bg-background-light text-background-dark overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-sm border border-white/30 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300;
+  }
+
+  .glass-input {
+    @apply bg-white/50 backdrop-blur-sm border border-white/40 rounded-xl px-4 py-2 outline-none focus:ring-2 focus:ring-primary/50 transition-all;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-glow {
+    animation: glow 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes glow {
+    from { box-shadow: 0 0 5px theme('colors.primary'), 0 0 10px theme('colors.primary'); }
+    to { box-shadow: 0 0 20px theme('colors.primary'), 0 0 30px theme('colors.primary'); }
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(244, 92, 37, 0.3);
+  }
+}
