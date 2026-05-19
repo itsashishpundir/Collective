@@ -1,0 +1,6 @@
+node_modules/
+playwright/.cache/
+.env
+data/session.json
+data/runtime.json
+data/last-login-warning.txt

@@ -1,0 +1,10 @@
+{
+  "targetAccount": "openai",
+  "analyticsPollMinutes": 30,
+  "replyDelayMinutesMin": 2,
+  "replyDelayMinutesMax": 5,
+  "typingDelayMsMin": 50,
+  "typingDelayMsMax": 150,
+  "loopPauseMs": 45000,
+  "headless": true
+}

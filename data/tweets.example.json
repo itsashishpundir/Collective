@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tweet-001",
+    "text": "Queue item for a normal post.",
+    "status": "queued",
+    "type": "post",
+    "analysis": {
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "lastScrapedAt": null
+    }
+  },
+  {
+    "id": "reply-001",
+    "text": "Queue item for a reply.",
+    "status": "queued",
+    "type": "reply",
+    "targetAccount": "openai",
+    "analysis": {
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "lastScrapedAt": null
+    }
+  }
+]

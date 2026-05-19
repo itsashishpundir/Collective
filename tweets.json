@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tweet-001",
+    "kind": "post",
+    "text": "Hello from the automation queue.",
+    "status": "queued",
+    "analysis": {}
+  },
+  {
+    "id": "reply-001",
+    "kind": "reply",
+    "targetAccount": "OpenAI",
+    "text": "Thoughtful short reply.",
+    "status": "queued",
+    "analysis": {}
+  }
+]
